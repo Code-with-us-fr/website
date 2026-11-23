@@ -40,5 +40,11 @@
     "role": "Développeur Fullstack Senior | Tech Lead Angular/NodeJS | Dev Java/.Net/Python",
     "linkedinUrl": "https://www.linkedin.com/in/pierrefervel/",
     "avatar": "images/photos/pierre.png"
+  },
+  {
+    "name": "Martin Mouterde",
+    "role": "Développeur Fullstack Senior | Tech Lead & Architecte applicatif NodeJS/Java",
+    "linkedinUrl": "https://www.linkedin.com/in/martin-mouterde/",
+    "avatar": "images/photos/martin.png"
   }
 ]
