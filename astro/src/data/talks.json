@@ -1,5 +1,40 @@
 [
   {
+    "title": "Jointures et agrégats en SQL : pièges classiques et fonctionnalités méconnues",
+    "event": "Breizhcamp 2026",
+    "description": "Les jointures et les agrégats SQL semblent simples… jusqu'à ce qu'ils réservent quelques mauvaises surprises ! Doublons inattendus, choix entre INNER et LEFT JOIN, pagination, window functions ou encore CUBE et ROLLUP : explorez les pièges classiques et les fonctionnalités avancées de PostgreSQL. Un talk pratique pour mieux maîtriser SQL et écrire des requêtes plus expressives, puissantes et efficaces.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=WnZOm01OeSs",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "title": "Rejouer une partie, rejouer le système de la matrice : des replays de jeux vidéo à l’event sourcing",
+    "event": "Breizhcamp 2026",
+    "description": "Et si nos systèmes backend fonctionnaient comme les replays de jeux vidéo ? À travers des exemples concrets issus du gaming, Pierre Fervel nous fait découvrir l'event sourcing et ses possibilités : rejouer une session, remonter le temps pour débuguer, auditer ou reconstruire l'état d'un système. Un talk mêlant démonstrations ludiques et architecture logicielle pour comprendre les bénéfices, les limites et les cas d'usage concrets de cette approche.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=BAF1uRe528c",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "title": "Développer un moteur de règle en 50 minutes, l'AST à la rescousse",
+    "event": "Breizhcamp 2026",
+    "description": "Comment construire un moteur de règles capable de transformer des documents JSON à partir d'un DSL maison ? À travers un retour d'expérience concret, découvrez comment l'AST (Abstract Syntax Tree) permet de modéliser simplement un langage et d'en interpréter les instructions. Une démonstration live en Kotlin pour comprendre un concept fondamental, éviter les usines à gaz et écrire du code plus simple et maintenable !",
+    "youtubeUrl": "https://www.youtube.com/watch?v=OmqSijczQwQ",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "title": "Du rate limiting technique à la plateforme API monétisée : notre retour d'expérience",
+    "event": "Breizhcamp 2026",
+    "description": "Comment transformer un simple mécanisme de rate limiting en une véritable plateforme API monétisable ? À travers notre retour d'expérience chez Whoz, découvrez les choix d'architecture et les défis techniques rencontrés pour passer de la limitation de débit à la gestion de quotas, d'offres premium et de facturation à l'usage. Un talk concret autour de Spring Cloud Gateway, Redis, performance et observabilité, entre enjeux techniques et besoins business.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=sXGZmKbu6yo",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60"
+  },
+  {
+    "title": "Burn-out : The Matrix Reboot",
+    "event": "Breizhcamp 2026",
+    "description": "Et si le travail était une Matrice dont il fallait apprendre à s'échapper ? À travers les références à Matrix, l'humour et l'autodérision, Pierre Fervel décrypte les 10 pièges du quotidien professionnel qui peuvent nous conduire au burn-out. Un talk énergique et décalé pour prendre du recul sur notre rapport au travail et repartir avec des clés concrètes pour retrouver l'équilibre.",
+    "youtubeUrl": "https://www.youtube.com/watch?v=CFzlKIqY4h0",
+    "image": "https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=500&auto=format&fit=crop&q=60"
+  },
+  {
     "title": "API Security 2026 : Comment éviter de finir sur Have I Been Pwned ?",
     "event": "Devoxx France 2025",
     "description": "Ce talk présente les menaces API actuelles et futures (tokens volés, clés exposées, attaques par re-jeu) et détaille les meilleures pratiques 2026 : mise à jour OAuth 2.1, sécurisation JWT, DPoP, mTLS, approche Zero Trust et API gateways, avec démonstration live des risques et conseils concrets pour se protéger.",
