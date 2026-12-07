@@ -1,0 +1,142 @@
+---
+import formations from '../data/formations.json';
+
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<section id="formations" class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 pb-20 scroll-mt-20">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- En-tête de section -->
+        <div class="mb-14">
+            <h2 class="text-xs font-bold uppercase tracking-wider text-esn-blue mb-3">
+                FORMATIONS
+            </h2>
+            <p class="text-2xl sm:text-3xl lg:text-4xl font-bold text-slate-900 tracking-tight mb-4">
+                Montez en compétence avec des praticiens du terrain
+            </p>
+            <p class="text-base text-slate-600 leading-relaxed">
+                Des sessions pragmatiques centrées sur la mise en pratique réelle. Nous adaptons nos formats à vos équipes : session d'une journée, ateliers ciblés ou accompagnement sur-mesure en intra-entreprise.
+            </p>
+        </div>
+
+        <!-- Grille des formations -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+
+            {formations.map((formation) => (
+                    <article class="bg-white rounded-2xl border border-slate-200/80 shadow-sm hover:shadow-md hover:border-esn-blue/40 transition-all duration-300 flex flex-col justify-between p-6 sm:p-8 group">
+                        <div>
+                            <!-- Badges d'information -->
+                            <div class="flex flex-wrap items-center gap-2 mb-5">
+              <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-blue-50 text-esn-blue">
+                {formation.category}
+              </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700">
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-3.5 h-3.5 text-slate-500">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                </svg>
+                                    {formation.duration}
+              </span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-medium bg-slate-100 text-slate-700">
+                {formation.level}
+              </span>
+                            </div>
+
+                            <!-- Titre & Sous-titre -->
+                            <h3 class="text-xl sm:text-2xl font-bold text-slate-900 group-hover:text-esn-blue transition-colors mb-2">
+                                <a href={`${baseUrl}/formations/${formation.slug}`}>
+                                    {formation.title}
+                                </a>
+                            </h3>
+                            <p class="text-sm font-medium text-slate-500 mb-4">
+                                {formation.subtitle}
+                            </p>
+
+                            <!-- Description courte -->
+                            <p class="text-sm text-slate-600 leading-relaxed mb-6">
+                                {formation.shortDescription}
+                            </p>
+
+                            <!-- Points clés rapides -->
+                            <div class="border-t border-slate-100 pt-5 mb-6 space-y-2.5">
+                                <div class="flex items-start gap-2.5 text-xs text-slate-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-0.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span><strong>Public :</strong> Designers, managers, chefs de projet, PO & PM</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 text-xs text-slate-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-0.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span><strong>Format :</strong> 5 séquences pratiques (Matin : prise en main · Après-midi : ateliers métier)</span>
+                                </div>
+                                <div class="flex items-start gap-2.5 text-xs text-slate-600">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-0.5">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span><strong>Prérequis :</strong> {formation.prerequisiteSummary}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Action -->
+                        <div class="pt-2 flex items-center justify-between gap-4">
+                            <a
+                                    href={`${baseUrl}/formations/${formation.slug}`}
+                                    class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-esn-blue text-white text-sm font-semibold hover:bg-esn-blue-dark transition-colors w-full sm:w-auto"
+                            >
+                                <span>Découvrir le programme</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5 21 12m0 0-7.5 7.5M21 12H3" />
+                                </svg>
+                            </a>
+                        </div>
+                    </article>
+            ))}
+
+            <!-- Carte Formats & Sur-mesure (pour montrer la flexibilité de votre offre) -->
+            <div class="bg-slate-900 text-white rounded-2xl p-6 sm:p-8 flex flex-col justify-between relative overflow-hidden">
+                <div>
+          <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-semibold bg-white/10 text-blue-300 mb-5">
+            Formats flexibles & Intra-entreprise
+          </span>
+                    <h3 class="text-xl sm:text-2xl font-bold mb-3">
+                        Un programme adapté à vos équipes et vos outils
+                    </h3>
+                    <p class="text-sm text-slate-300 leading-relaxed mb-6">
+                        Que vous souhaitiez acculturer vos équipes non techniques ou faire monter en puissance vos développeurs sur le Software Craftsmanship, l'architecture ou l'IA, nous concevons des parcours sur-mesure.
+                    </p>
+
+                    <ul class="space-y-3 text-sm text-slate-300 mb-8">
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-esn-blue/30 text-blue-300 flex items-center justify-center text-xs font-bold shrink-0">1</span>
+                            <span><strong>Intra-entreprise :</strong> dans vos locaux ou à distance, sur vos propres cas d'usage.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-esn-blue/30 text-blue-300 flex items-center justify-center text-xs font-bold shrink-0">2</span>
+                            <span><strong>Ateliers pratiques :</strong> sessions courtes ciblées sur un outil ou une méthodologie.</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-6 h-6 rounded-full bg-esn-blue/30 text-blue-300 flex items-center justify-center text-xs font-bold shrink-0">3</span>
+                            <span><strong>Accompagnement terrain :</strong> suivi post-formation pour ancrer les bonnes pratiques.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <a
+                            href="mailto:contact@codewithus.fr?subject=Demande%20de%20formation%20sur-mesure"
+                            class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-white text-slate-900 text-sm font-semibold hover:bg-slate-100 transition-colors w-full sm:w-auto"
+                    >
+                        <span>Discuter de votre besoin</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0l-7.5-4.615a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>

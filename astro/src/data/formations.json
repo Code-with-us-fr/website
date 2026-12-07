@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "claude-equipes-non-techniques",
+    "category": "Intelligence Artificielle",
+    "title": "Claude pour les équipes non techniques",
+    "subtitle": "Travailler et collaborer avec des agents IA en entreprise",
+    "pdfPath": "docs/programme-formation-claude-non-techniques.pdf",
+    "duration": "1 jour",
+    "level": "Niveau débutant",
+    "prerequisiteSummary": "Aucune compétence technique",
+    "shortDescription": "Faites de Claude un véritable collègue de travail pour vos équipes, sans écrire une ligne de code : messagerie, agenda, maquettes et tickets Jira.",
+    "description": [
+      "L'IA générative ne se limite plus à répondre à des questions. Connectée à votre messagerie, à votre agenda, à vos documents et à vos outils métier, elle prépare un rendez-vous, rédige et relance, transforme un ticket en maquette ou rédige des user stories prêtes pour le sprint. Encore faut-il savoir lui confier le bon travail, et garder la main sur le résultat.",
+      "Cette formation d'une journée s'adresse aux profils non développeurs : designers, managers, chefs de projet, product owners et product managers. Elle part de situations de travail concrètes, pas de la technique.",
+      "Le matin, les participants prennent Claude en main : choisir le bon modèle, formuler une demande efficace, vérifier les réponses et protéger leurs données. L'après-midi est consacré aux métiers : passer d'un ticket de design à un prototype interactif avec Claude Design, puis transformer un retour client en tickets Jira complets."
+    ],
+    "objectives": [
+      "Comprendre ce que Claude sait faire, choisir le bon modèle et formuler des demandes qui donnent un bon résultat du premier coup.",
+      "Utiliser Claude avec méthode et en sécurité : vérifier ses réponses, protéger les données sensibles et garder la décision finale.",
+      "Connecter Claude à leurs outils du quotidien (messagerie, agenda, documents, Jira) et lui confier des missions complètes.",
+      "Automatiser leurs tâches récurrentes, par exemple des relances préparées chaque matin.",
+      "Produire en quelques minutes des livrables métier soignés : messages, prototypes interactifs, tickets et user stories.",
+      "Repartir avec un plan d'action et un premier cas d'usage à lancer dans leur équipe."
+    ],
+    "targetAudience": "Designers UX/UI, managers, chefs de projet, product owners et product managers, et plus largement toute personne qui souhaite gagner du temps au quotidien avec l'IA sans être développeur. La formation convient aussi bien aux débutants qu'aux utilisateurs occasionnels de l'IA qui veulent passer à un usage structuré.",
+    "prerequisites": [
+      "Aucune compétence technique ni en programmation.",
+      "Utiliser au quotidien une messagerie, un agenda et des outils bureautiques.",
+      "Un ordinateur portable avec un navigateur récent et une connexion internet stable.",
+      "Un accès à Claude (les modalités sont précisées à l'inscription)."
+    ],
+    "pedagogy": [
+      {
+        "step": "01",
+        "title": "Le formateur montre",
+        "description": "Une démonstration en direct, sur un cas différent du vôtre."
+      },
+      {
+        "step": "02",
+        "title": "Vous avez une mission",
+        "description": "Une situation, un objectif et un résultat attendu. À vous de trouver comment l'obtenir avec Claude."
+      },
+      {
+        "step": "03",
+        "title": "On compare",
+        "description": "Un débrief collectif : ce qui a marché, ce que Claude a manqué, les bons réflexes à garder."
+      }
+    ],
+    "sequences": [
+      {
+        "period": "Matin · Prendre Claude en main",
+        "items": [
+          {
+            "number": "1",
+            "tag": "PRISE EN MAIN",
+            "title": "Comprendre Claude",
+            "weDo": "Nous découvrons ce que Claude sait faire et comparons ses différents modèles sur vos propres demandes.",
+            "youLearn": "Choisir le bon modèle et formuler des demandes qui donnent un bon résultat du premier coup.",
+            "youCanDo": "Utiliser Claude chaque jour avec méthode, en vérifiant ses réponses et en protégeant vos données.",
+            "topics": [
+              "Ce que Claude sait faire : rédiger, analyser, synthétiser, produire des documents et agir dans vos outils",
+              "Les différents modèles et leurs forces : rapidité, profondeur de raisonnement, usages recommandés",
+              "Bien formuler une demande : contexte, objectif, format attendu, exemples",
+              "Vérifier les réponses : repérer les erreurs et les inventions, garder la relecture humaine",
+              "Protéger vos données : ce que l'on peut partager, ce qui doit rester hors de l'outil"
+            ],
+            "practice": [
+              "Comparer les modèles de Claude sur vos propres demandes de travail",
+              "Améliorer une demande pas à pas jusqu'à obtenir le bon résultat du premier coup"
+            ]
+          },
+          {
+            "number": "2",
+            "tag": "CAS CONCRET",
+            "title": "Votre campagne de prospection",
+            "weDo": "Avec votre mail et votre agenda, nous lançons une campagne de prospection qui prépare seule ses relances chaque matin.",
+            "youLearn": "Faire rédiger vos messages, proposer des rendez-vous et relancer les clients qui n'ont pas répondu.",
+            "youCanDo": "Confier vos relances à Claude et gagner du temps dès demain.",
+            "topics": [
+              "Connecter Claude à votre messagerie, à votre agenda et à vos documents",
+              "Confier une mission complète : Claude cherche lui-même l'information dont il a besoin",
+              "Créer une skill qui applique vos règles d'écriture à chaque message",
+              "Proposer des créneaux réellement libres dans votre agenda",
+              "Programmer une tâche automatique qui prépare les relances chaque matin",
+              "Garder la main : tous les messages restent en brouillon jusqu'à votre relecture"
+            ],
+            "practice": [
+              "Répondre à un nouveau prospect avec les bonnes informations et des créneaux disponibles",
+              "Préparer les relances des seuls contacts qui n'ont pas répondu",
+              "Lancer la tâche planifiée qui prendra le relais chaque matin"
+            ]
+          }
+        ]
+      },
+      {
+        "period": "Après-midi · Claude au service de votre métier",
+        "items": [
+          {
+            "number": "3",
+            "tag": "UX",
+            "title": "De l'idée au prototype",
+            "weDo": "Nous partons d'un ticket de design : Claude le transforme en maquette interactive que nous affinons ensemble.",
+            "youLearn": "Briefer Claude Design, comparer des variantes et appliquer votre charte graphique.",
+            "youCanDo": "Présenter un prototype soigné en quelques minutes, prêt à partager.",
+            "topics": [
+              "Briefer Claude Design à partir de vos sources : ticket, compte rendu d'atelier, contenus réels",
+              "Appliquer une charte graphique : couleurs, typographies, composants",
+              "Générer et comparer plusieurs variantes d'un même écran",
+              "Affiner la maquette par commentaires successifs",
+              "Vérifier l'accessibilité : contrastes, tailles, lisibilité",
+              "Partager le prototype ou l'exporter pour le présenter au client"
+            ],
+            "practice": [
+              "Transformer un ticket de design en maquette interactive fidèle à la charte",
+              "Améliorer la maquette en binôme et la préparer pour une présentation"
+            ]
+          },
+          {
+            "number": "4",
+            "tag": "PO ET PM",
+            "title": "Du retour client au ticket Jira",
+            "weDo": "Nous transformons un retour client en ticket de bug, puis un besoin flou en user stories, créés directement dans Jira.",
+            "youLearn": "Faire rédiger, critiquer et créer vos tickets par Claude.",
+            "youCanDo": "Livrer à vos équipes des tickets complets, prêts pour le sprint, sans rien recopier.",
+            "topics": [
+              "Transformer un retour client en ticket de bug : étapes pour reproduire, résultat attendu",
+              "Découper un besoin flou en user stories avec leurs critères d'acceptation",
+              "Faire critiquer vos tickets par Claude : oublis, ambiguïtés, doublons",
+              "Créer les tickets directement dans Jira, après votre validation"
+            ],
+            "practice": [
+              "Rédiger un ticket de bug complet à partir d'un retour client",
+              "Passer d'un besoin flou à des user stories prêtes pour le sprint, créées dans Jira"
+            ]
+          },
+          {
+            "number": "5",
+            "tag": "CONCLUSION",
+            "title": "Votre plan d'action",
+            "weDo": "Nous faisons le bilan et chacun choisit l'usage qu'il lance dès lundi.",
+            "youLearn": "Les bons réflexes pour utiliser Claude avec vos propres outils, en toute sécurité.",
+            "youCanDo": "Démarrer dès la semaine prochaine avec un cas réel et une première tâche automatique.",
+            "topics": [
+              "Bilan de la journée et retour sur les bons réflexes",
+              "Utiliser Claude avec vos propres outils, en toute sécurité",
+              "Identifier les tâches de votre poste qui gagneraient le plus à être confiées à Claude"
+            ],
+            "practice": [
+              "Chacun définit son premier cas d'usage réel et sa première tâche automatique, à lancer dès lundi"
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

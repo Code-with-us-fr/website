@@ -1,0 +1,283 @@
+---
+import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import formations from '../../data/formations.json';
+
+export function getStaticPaths() {
+    return formations.map((formation) => ({
+        params: { slug: formation.slug },
+        props: { formation },
+    }));
+}
+
+const { formation } = Astro.props;
+const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
+---
+
+<Layout title={`${formation.title} - Formation Code with us`}>
+    <Header />
+
+    <main class="bg-slate-50 min-h-screen pb-24">
+
+        <!-- En-tête Hero de la formation -->
+        <div class="bg-white border-b border-slate-200/80 pt-10 pb-14">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- Fil d'Ariane -->
+                <nav class="text-xs font-medium text-slate-400 mb-6 flex flex-wrap items-center gap-2">
+                    <a href={`${baseUrl}/`} class="hover:text-esn-blue transition">Accueil</a>
+                    <span>/</span>
+                    <a href={`${baseUrl}/#formations`} class="hover:text-esn-blue transition">Formations</a>
+                    <span>/</span>
+                    <span class="text-slate-600">{formation.title}</span>
+                </nav>
+
+                <!-- Badges -->
+                <div class="flex flex-wrap items-center gap-2.5 mb-4">
+          <span class="px-3 py-1 rounded-full text-xs font-bold uppercase tracking-wider bg-blue-50 text-esn-blue">
+            Programme de formation
+          </span>
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+            {formation.duration}
+          </span>
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+            {formation.level}
+          </span>
+                    <span class="px-3 py-1 rounded-full text-xs font-semibold bg-slate-100 text-slate-700">
+            {formation.prerequisiteSummary}
+          </span>
+                </div>
+
+                <!-- Titres -->
+                <h1 class="text-3xl sm:text-4xl lg:text-5xl font-bold text-slate-900 tracking-tight leading-[1.15] mb-3">
+                    {formation.title}
+                </h1>
+                <p class="text-lg sm:text-xl font-medium text-esn-blue mb-8">
+                    {formation.subtitle}
+                </p>
+
+                <!-- Boutons d'action -->
+                <div class="flex flex-wrap items-center gap-4">
+                    <a
+                            href={`mailto:contact@codewithus.fr?subject=${encodeURIComponent(`Inscription / Devis : ${formation.title}`)}`}
+                            class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-esn-blue text-white text-sm font-semibold hover:bg-esn-blue-dark transition-colors shadow-sm"
+                    >
+                        <span>Organiser une session</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 0 1-2.25 2.25h-15a2.25 2.25 0 0 1-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0 0 19.5 4.5h-15a2.25 2.25 0 0 0-2.25 2.25m19.5 0v.243a2.25 2.25 0 0 1-1.07 1.916l-7.5 4.615a2.25 2.25 0 0 1-2.36 0l-7.5-4.615a2.25 2.25 0 0 1-1.07-1.916V6.75" />
+                        </svg>
+                    </a>
+
+                    {formation.pdfPath && (
+                            <a
+                                    href={`${baseUrl}/${formation.pdfPath}`}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-slate-200 bg-white text-slate-700 text-sm font-semibold hover:border-esn-blue hover:text-esn-blue transition-colors"
+                            >
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-esn-blue">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3" />
+                                </svg>
+                                <span>Consulter la plaquette (PDF)</span>
+                            </a>
+                    )}
+
+                    <a
+                            href="#programme-detaille"
+                            class="inline-flex items-center justify-center px-5 py-3 rounded-lg border border-slate-200 bg-white text-slate-700 text-sm font-semibold hover:bg-slate-50 transition-colors"
+                    >
+                        Voir le programme détaillé
+                    </a>
+                </div>
+
+            </div>
+        </div>
+
+        <!-- Corps de la page -->
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 space-y-12">
+
+            <!-- Description & Objectifs pédagogiques -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+
+                <!-- Description -->
+                <div class="lg:col-span-7 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8 space-y-4">
+                    <h2 class="text-xl font-bold text-slate-900">Présentation</h2>
+                    {formation.description.map((paragraph) => (
+                            <p class="text-sm text-slate-600 leading-relaxed">
+                                {paragraph}
+                            </p>
+                    ))}
+                </div>
+
+                <!-- Objectifs pédagogiques -->
+                <div class="lg:col-span-5 bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                    <h2 class="text-xl font-bold text-slate-900 mb-2">Objectifs pédagogiques</h2>
+                    <p class="text-xs text-slate-500 mb-5">À l'issue de la formation, les participants seront capables de :</p>
+                    <ul class="space-y-3.5">
+                        {formation.objectives.map((objective) => (
+                                <li class="flex items-start gap-3 text-sm text-slate-700 leading-snug">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2.5" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-1">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span>{objective}</span>
+                                </li>
+                        ))}
+                    </ul>
+                </div>
+
+            </div>
+
+            <!-- Pédagogie par la pratique -->
+            <section class="bg-slate-900 text-white rounded-2xl p-6 sm:p-10">
+                <div class="max-w-2xl mb-8">
+                    <h2 class="text-xl sm:text-2xl font-bold mb-2">Une pédagogie par la pratique</h2>
+                    <p class="text-sm text-slate-300">
+                        Chaque atelier suit le même déroulé, pensé pour que chacun reparte en sachant refaire seul :
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                    {formation.pedagogy.map((item) => (
+                            <div class="bg-slate-800/80 border border-slate-700/80 rounded-xl p-5">
+                                <span class="text-2xl font-extrabold text-blue-400 block mb-2">{item.step}</span>
+                                <h3 class="text-base font-bold text-white mb-1.5">{item.title}</h3>
+                                <p class="text-xs text-slate-300 leading-relaxed">{item.description}</p>
+                            </div>
+                    ))}
+                </div>
+
+                <div class="flex items-start sm:items-center gap-3 pt-5 border-t border-slate-800 text-xs text-slate-300">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-blue-400 shrink-0">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75 11.25 15 15 9.75m-3-7.036A11.959 11.959 0 0 1 3.598 6 11.99 11.99 0 0 0 3 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285Z" />
+                    </svg>
+                    <span>
+            <strong class="text-white">Un cadre sécurisé :</strong> les exercices utilisent des données fictives, et rien n'est envoyé ni créé sans votre relecture.
+          </span>
+                </div>
+            </section>
+
+            <!-- Programme détaillé -->
+            <section id="programme-detaille" class="space-y-8 scroll-mt-10">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-slate-900 tracking-tight">
+                        Programme détaillé · 5 séquences
+                    </h2>
+                </div>
+
+                {formation.sequences.map((block) => (
+                        <div class="space-y-5">
+                            <!-- Bandeau période (Matin / Après-midi) -->
+                            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-lg bg-esn-blue text-white text-sm font-bold">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+                                </svg>
+                                <span>{block.period}</span>
+                            </div>
+
+                            <!-- Cartes des séquences -->
+                            <div class="space-y-6">
+                                {block.items.map((seq) => (
+                                        <div class="bg-white rounded-2xl border border-slate-200/80 shadow-sm p-6 sm:p-8">
+                                            <div class="flex flex-wrap items-center gap-3 mb-3">
+                    <span class="text-xs font-bold uppercase tracking-wider px-2.5 py-1 rounded bg-slate-100 text-slate-600">
+                      {seq.tag}
+                    </span>
+                                                <h3 class="text-lg sm:text-xl font-bold text-slate-900">
+                                                    {seq.number}. {seq.title}
+                                                </h3>
+                                            </div>
+
+                                            <!-- Encarts Nous ferons / Vous apprendrez / Vous saurez faire -->
+                                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 bg-slate-50 rounded-xl p-4 mb-6 text-xs leading-relaxed">
+                                                <div>
+                                                    <span class="font-bold text-esn-blue block mb-1">Nous ferons</span>
+                                                    <p class="text-slate-600">{seq.weDo}</p>
+                                                </div>
+                                                <div>
+                                                    <span class="font-bold text-esn-blue block mb-1">Vous apprendrez</span>
+                                                    <p class="text-slate-600">{seq.youLearn}</p>
+                                                </div>
+                                                <div>
+                                                    <span class="font-bold text-esn-blue block mb-1">Vous saurez faire</span>
+                                                    <p class="text-slate-600">{seq.youCanDo}</p>
+                                                </div>
+                                            </div>
+
+                                            <!-- Au programme & Mise en pratique -->
+                                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 text-sm">
+                                                <div>
+                                                    <h4 class="text-xs font-bold uppercase tracking-wider text-slate-400 mb-3">Au programme</h4>
+                                                    <ul class="space-y-2 text-slate-600">
+                                                        {seq.topics.map((topic) => (
+                                                                <li class="flex items-start gap-2.5">
+                                                                    <span class="w-1.5 h-1.5 rounded-full bg-esn-blue shrink-0 mt-2"></span>
+                                                                    <span>{topic}</span>
+                                                                </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+
+                                                <div class="bg-blue-50/50 rounded-xl p-4 border border-blue-100/80">
+                                                    <h4 class="text-xs font-bold uppercase tracking-wider text-esn-blue mb-3">Mise en pratique</h4>
+                                                    <ul class="space-y-2 text-slate-700">
+                                                        {seq.practice.map((item) => (
+                                                                <li class="flex items-start gap-2.5">
+                                                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-0.5">
+                                                                        <path stroke-linecap="round" stroke-linejoin="round" d="m8.25 4.5 7.5 7.5-7.5 7.5" />
+                                                                    </svg>
+                                                                    <span>{item}</span>
+                                                                </li>
+                                                        ))}
+                                                    </ul>
+                                                </div>
+                                            </div>
+                                        </div>
+                                ))}
+                            </div>
+                        </div>
+                ))}
+            </section>
+
+            <!-- Public cible & Prérequis -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                    <h2 class="text-lg font-bold text-slate-900 mb-3">Public cible</h2>
+                    <p class="text-sm text-slate-600 leading-relaxed">
+                        {formation.targetAudience}
+                    </p>
+                </div>
+
+                <div class="bg-white rounded-2xl border border-slate-100 shadow-sm p-6 sm:p-8">
+                    <h2 class="text-lg font-bold text-slate-900 mb-3">Prérequis</h2>
+                    <ul class="space-y-2.5 text-sm text-slate-600">
+                        {formation.prerequisites.map((req) => (
+                                <li class="flex items-start gap-2.5">
+                                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-esn-blue shrink-0 mt-1">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="m4.5 12.75 6 6 9-13.5" />
+                                    </svg>
+                                    <span>{req}</span>
+                                </li>
+                        ))}
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Call-to-action final -->
+            <div class="bg-white rounded-2xl border border-slate-200 p-8 sm:p-10 text-center max-w-3xl mx-auto">
+                <h2 class="text-2xl font-bold text-slate-900 mb-3">
+                    Intéressé par cette formation pour vos équipes ?
+                </h2>
+                <p class="text-sm text-slate-600 mb-6 max-w-xl mx-auto">
+                    Contactez-nous pour planifier une session intra-entreprise, obtenir un devis ou adapter certains ateliers à vos outils métier.
+                </p>
+                <a
+                        href={`mailto:contact@codewithus.fr?subject=${encodeURIComponent(`Demande d'information : ${formation.title}`)}`}
+                        class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-esn-blue text-white text-sm font-semibold hover:bg-esn-blue-dark transition-colors"
+                >
+                    <span>Contacter Code with us</span>
+                </a>
+            </div>
+
+        </div>
+    </main>
+</Layout>
