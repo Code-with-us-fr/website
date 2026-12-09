@@ -7,6 +7,8 @@
     "pdfPath": "docs/programme-formation-claude-non-techniques.pdf",
     "duration": "1 jour",
     "level": "Niveau débutant",
+    "cardPublic": "Designers, managers, chefs de projet, PO & PM",
+    "cardFormat": "5 séquences pratiques (Matin : prise en main · Après-midi : ateliers métier)",
     "prerequisiteSummary": "Aucune compétence technique",
     "shortDescription": "Faites de Claude un véritable collègue de travail pour vos équipes, sans écrire une ligne de code : messagerie, agenda, maquettes et tickets Jira.",
     "description": [
@@ -148,6 +150,132 @@
             "practice": [
               "Chacun définit son premier cas d'usage réel et sa première tâche automatique, à lancer dès lundi"
             ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "developper-avec-claude-code",
+    "category": "Intelligence Artificielle",
+    "title": "Développer avec Claude Code sur un vrai projet",
+    "subtitle": "Formation Claude Code pour les équipes de développement",
+    "pdfPath": "docs/programme-formation-claude-code-developpeurs.pdf",
+    "duration": "2 jours",
+    "level": "Développeurs",
+    "cardPublic": "Développeurs et tech leads (toute stack)",
+    "cardFormat": "4 séquences pratiques sur 2 jours (sur un projet réel)",
+    "prerequisiteSummary": "Pratique d'un langage de dev et de Git",
+    "shortDescription": "Faites de Claude Code un membre à part entière de votre équipe : explorez un dépôt réel, configurez CLAUDE.md, skills, MCP et hooks, et maîtrisez sécurité et coûts.",
+    "description": [
+      "Faites de Claude Code un membre à part entière de votre équipe de développement. Claude Code est un agent de développement : il explore un dépôt, écrit et modifie le code, lance les tests et prépare les commits. Bien piloté, il accélère tout le cycle de développement, de la spécification à la revue. Mal cadré, il coûte cher et produit du code qu'il faut reprendre.",
+      "Cette formation de deux jours s'adresse aux développeurs qui veulent intégrer Claude Code à leur quotidien et à celui de leur équipe. Elle se déroule sur un projet réel, du premier prompt jusqu'au commit.",
+      "Le premier jour, les participants prennent Claude Code en main : commandes essentielles, modes de permission, plan mode et prompts efficaces. Ils lui apprennent ensuite le projet, avec le CLAUDE.md, la mémoire, les skills et les sous-agents, pour qu'il respecte les conventions de l'équipe. Le second jour est consacré à l'intégration : connecter Claude Code aux outils de l'équipe avec MCP, imposer des règles avec les hooks, structurer des workflows agentiques et automatiser en mode headless, avant de traiter la sécurité, la maîtrise des coûts et le plan d'adoption."
+    ],
+    "objectives": [
+      "Comprendre le fonctionnement d'un agent de code : modèles, tokens, contexte et modes de permission.",
+      "Piloter Claude Code avec méthode et mener une tâche réelle du prompt jusqu'au commit, en vérifiant le résultat.",
+      "Donner à Claude le contexte de son projet avec le CLAUDE.md, la mémoire, les skills et les sous-agents.",
+      "Connecter Claude Code à ses outils grâce à MCP et imposer ses règles avec des hooks.",
+      "Intégrer Claude Code à son cycle de développement, de la spécification à la revue, et l'automatiser en mode headless.",
+      "Protéger ses secrets et son code, lire et réduire sa consommation, et déployer Claude Code dans son équipe."
+    ],
+    "targetAudience": "Développeurs et tech leads qui souhaitent utiliser Claude Code au quotidien et préparer son adoption dans leur équipe, quelle que soit leur stack.",
+    "prerequisites": [
+      "Être développeur et pratiquer un langage au quotidien (Java ou Kotlin par exemple).",
+      "Utiliser Git.",
+      "Un ordinateur portable avec son environnement de développement habituel.",
+      "Un accès à Claude : les modalités sont à définir ensemble."
+    ],
+    "pedagogy": [
+      {
+        "step": "01",
+        "title": "Comprendre",
+        "description": "Le fonctionnement de l'agent, ses commandes et ses limites."
+      },
+      {
+        "step": "02",
+        "title": "Configurer",
+        "description": "Claude Code adapté à votre projet : conventions, procédures, outils et règles."
+      },
+      {
+        "step": "03",
+        "title": "Adopter",
+        "description": "Sécurité, coûts et plan d'adoption pour déployer en confiance."
+      }
+    ],
+    "sequences": [
+      {
+        "period": "Jour 1 · Prise en main et contexte projet",
+        "items": [
+          {
+            "number": "1",
+            "tag": "JOUR 1 MATIN",
+            "title": "Prendre Claude Code en main",
+            "weDo": "Nous prenons en main Claude Code sur un projet réel, des premières commandes aux premières tâches confiées à l'agent.",
+            "youLearn": "Choisir le bon modèle, piloter l'agent avec les bonnes commandes et formuler des demandes qui réussissent du premier coup.",
+            "youCanDo": "Confier une tâche réelle à Claude Code et la mener du prompt jusqu'au commit, en vérifiant le résultat.",
+            "topics": [
+              "Les fondamentaux : modèles, agents de code, tokens et contexte",
+              "Les commandes essentielles et les modes de permission",
+              "Explorer et comprendre un dépôt avec l'agent",
+              "Les composantes d'un bon prompt",
+              "Piloter l'agent : plan mode, tests, retour en arrière"
+            ],
+            "practice": []
+          },
+          {
+            "number": "2",
+            "tag": "JOUR 1 APRÈS-MIDI",
+            "title": "Lui apprendre votre projet",
+            "weDo": "Nous configurons Claude Code pour qu'il travaille comme votre équipe, avec vos conventions, vos procédures et des sous-agents.",
+            "youLearn": "Donner à Claude le contexte de votre projet, capitaliser vos procédures dans des skills et déléguer à des sous-agents.",
+            "youCanDo": "Faire respecter vos conventions par Claude Code et partager ces réglages avec toute l'équipe.",
+            "topics": [
+              "Le CLAUDE.md : rôle, contenu, bonnes pratiques",
+              "La mémoire de Claude (auto memory)",
+              "Les skills : capitaliser vos procédures",
+              "Les sous-agents : intégrés et personnalisés",
+              "Quand déléguer, et ce que cela coûte"
+            ],
+            "practice": []
+          }
+        ]
+      },
+      {
+        "period": "Jour 2 · Outils, automatisation, sécurité et coûts",
+        "items": [
+          {
+            "number": "3",
+            "tag": "JOUR 2 MATIN",
+            "title": "Connecter et automatiser",
+            "weDo": "Nous connectons Claude Code à vos outils, puis nous mettons en place des garde-fous et des workflows pour l'automatiser.",
+            "youLearn": "Connecter vos outils grâce à MCP, imposer vos règles avec des hooks et structurer un workflow agentique.",
+            "youCanDo": "Faire travailler Claude Code avec vos outils et l'intégrer à votre cycle de développement, de la spécification à la revue.",
+            "topics": [
+              "Le tool use et le protocole MCP",
+              "Connecter Claude Code à vos outils",
+              "Les hooks : appliquer vos règles à chaque action",
+              "Les workflows agentiques : spécifier, planifier, relire",
+              "Automatiser : le mode headless et ses usages"
+            ],
+            "practice": []
+          },
+          {
+            "number": "4",
+            "tag": "JOUR 2 APRÈS-MIDI",
+            "title": "Sécuriser, maîtriser, adopter",
+            "weDo": "Nous passons en revue les risques de sécurité et les leviers de maîtrise des coûts, puis nous construisons votre plan d'adoption.",
+            "youLearn": "Protéger vos secrets et votre code, lire et réduire votre consommation.",
+            "youCanDo": "Déployer Claude Code dans votre équipe en confiance, avec des règles de sécurité et des coûts maîtrisés.",
+            "topics": [
+              "Les risques : prompt injection directe et indirecte",
+              "Les protections : règles deny, hooks, isolation",
+              "Lire sa consommation et comprendre la facture",
+              "Abonnement ou API, suivi d'équipe, réduction des coûts",
+              "Votre plan d'adoption"
+            ],
+            "practice": []
           }
         ]
       }
