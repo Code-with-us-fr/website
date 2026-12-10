@@ -18,6 +18,13 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    {import.meta.env.PROD && (
+        <script
+            defer
+            src="https://cloud.umami.is/script.js"
+            data-website-id="2427033c-dadd-4a0d-8b0b-84caebcf37c2"
+            ></script>
+    )}
 </head>
 <body class="font-['Poppins'] bg-slate-50 text-slate-900 antialiased selection:bg-blue-500 selection:text-white min-h-full flex flex-col">
 <!-- Conteneur principal qui prend tout l'espace disponible -->

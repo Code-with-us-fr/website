@@ -77,6 +77,8 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                                     href={`${baseUrl}/${formation.pdfPath}`}
                                     target="_blank"
                                     rel="noopener noreferrer"
+                                    data-umami-event="Ouverture PDF formation"
+                                    data-umami-event-formation={formation.slug}
                                     class="inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg border border-slate-200 bg-white text-slate-700 text-sm font-semibold hover:border-esn-blue hover:text-esn-blue transition-colors"
                             >
                                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-4 h-4 text-esn-blue">
@@ -278,6 +280,8 @@ const baseUrl = import.meta.env.BASE_URL.replace(/\/$/, "");
                 </p>
                 <a
                         href={`mailto:contact@codewithus.fr?subject=${encodeURIComponent(`Demande d'information : ${formation.title}`)}`}
+                        data-umami-event="Clic contact formation"
+                        data-umami-event-formation={formation.slug}
                         class="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-lg bg-esn-blue text-white text-sm font-semibold hover:bg-esn-blue-dark transition-colors"
                 >
                     <span>Contacter Code with us</span>
